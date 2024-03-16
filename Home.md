@@ -52,6 +52,14 @@ There was only one blue map to play in in the original game. Therefore, we added
 
 ## Gameplay
 
+The game starts as soon as the player enters `S` as an option. As it is in the original game, the objective is to eat all the dots and advance to the next round. Higher rounds affect the type of randomly spawning fruits and ghosts become faster and more aggressive. Scores earned in each round accumulate until the Pac-Man loses all three of his lives, after which the game ends. At the top of the screen, the current level, rounds, accumulated score, and remaining lives are shown. Ghosts are drawn with red, orange, purple, and blue circle emojis. Eating a power-up temporarily weakens ghosts and at this stage, Pac-Man can eat ghosts as well, granting up to 1600 points of score. After a certain amount of time throughout the game, a fruit granting bonus points spawns in the middle of the map and despawns when the timer runs out. The player can press `Shift + R` to restart or `Shift + Esc` to end the game.
+
+---
+![Gameplay 1](https://github.com/alphaanar/console-pac-man/blob/main/res/gameplay-1.png)
+---
+![Gameplay 2](https://github.com/alphaanar/console-pac-man/blob/main/res/gameplay-2.png)
+---
+
 ## Quit
 
 After having some fun and enjoying the game, the player can exit the game from the main menu with the option `Q`.
