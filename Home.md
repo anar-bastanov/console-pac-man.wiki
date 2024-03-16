@@ -42,7 +42,13 @@ The program will try to validate every possible user input and print an error me
 
 ## Levels
 
-There was only one blue map to play in in the original game. Therefore, we added four new maps to add a little more variety. In order to unlock the next level, the player has to reach a certain score in the previous level. This [page](https://github.com/alphaanar/console-pac-man/wiki/Levels) showcases all five levels, their colors, and the amount of score required to unlock them.
+There was only one blue map to play in in the original game. Therefore, we added four new maps to add a little more variety. To unlock the next level, the player has to reach a certain score in the previous level. This [page](https://github.com/alphaanar/console-pac-man/wiki/Levels) showcases all five levels, their colors, and the amount of score required to unlock them. The player can switch between levels with the option `L` and see their highest scores for every level with the option `H`.
+
+---
+![Choose Level](https://github.com/alphaanar/console-pac-man/blob/main/res/choose-level.png)
+---
+![Highest Scores](https://github.com/alphaanar/console-pac-man/blob/main/res/highest-scores.png)
+---
 
 ## Gameplay
 
