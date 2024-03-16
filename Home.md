@@ -11,7 +11,7 @@ Even after 44 years since its first release, Pac-Man is still fun to play. Many 
 The game starts with a little window greeting the player. The text slowly fills in and later it asks for a key press. Pressing `Enter` takes the player to the main menu. A short animation is performed before the main menu is listed. A big sign at the top of the screen displays the game title with a short animation using a "sliding window" effect and a loading bar below. Note that we make extensive use of [box-drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character) to draw grids and borders, [ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to manipulate foreground colors, background colors, and text styles, and [Unicode emojis](https://en.wikipedia.org/wiki/Emoji#In_Unicode) to represent various objects.
 
 ---
-![Launch](https://github.com/alphaanar/console-pacman/blob/main/res/launch.gif)
+![Launch](https://github.com/alphaanar/console-pac-man/blob/main/res/launch.gif)
 ---
 
 ## Menus & Prompts & Input Validation
@@ -39,3 +39,16 @@ The program will try to validate every possible user input and print an error me
 ---
 ![Menu](https://github.com/alphaanar/console-pac-man/blob/main/res/menu.gif)
 ---
+
+## Levels
+
+There was only one blue map to play in in the original game. Therefore, we added four new maps to add a little more variety. In order to unlock the next level, the player has to reach a certain score in the previous level. This [page](https://github.com/alphaanar/console-pac-man/wiki/Levels) showcases all five levels, their colors, and the amount of score required to unlock them.
+
+## Gameplay
+
+## Quit
+
+After having some fun and enjoying the game, the player can exit the game from the main menu with the option `Q`.
+
+---
+![Quit](https://github.com/alphaanar/console-pac-man/blob/main/res/quit.png)
