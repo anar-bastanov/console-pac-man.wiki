@@ -12,24 +12,28 @@
 
 ### Level 1
 
-![Level 1](https://github.com/alphaanar/console-pac-man/raw/main/res/level-1.png)
+<img src="https://github.com/alphaanar/console-pac-man/raw/main/res/level-1.png" alt="Level 1" width="500" />
+
 ---
 
 ### Level 2
 
-![Level 2](https://github.com/alphaanar/console-pac-man/raw/main/res/level-2.png)
+<img src="https://github.com/alphaanar/console-pac-man/raw/main/res/level-2.png" alt="Level 2" width="500" />
+
 ---
 
 ### Level 3
 
-![Level 3](https://github.com/alphaanar/console-pac-man/raw/main/res/level-3.png)
+<img src="https://github.com/alphaanar/console-pac-man/raw/main/res/level-3.png" alt="Level 3" width="500" />
+
 ---
 
 ### Level 4
 
-![Level 4](https://github.com/alphaanar/console-pac-man/raw/main/res/level-4.png)
+<img src="https://github.com/alphaanar/console-pac-man/raw/main/res/level-4.png" alt="Level 4" width="500" />
+
 ---
 
 ### Level 5
 
-![Level 5](https://github.com/alphaanar/console-pac-man/raw/main/res/level-5.png)
+<img src="https://github.com/alphaanar/console-pac-man/raw/main/res/level-5.png" alt="Level 5" width="500" />
