@@ -1,3 +1,35 @@
 # Details
 
-# Screenshots
+| Level | Foreground Color | Background Color | Required Score |
+|:-----:|:----------------:|:----------------:|:--------------:|
+| I     | ![#1338C2](https://placehold.it/15/1338C2?text=) #1338C2 | ![#141432](https://placehold.it/15/141432?text=) #141432 | None  |
+| II    | ![#32217A](https://placehold.it/15/32217A?text=) #32217A | ![#0F050F](https://placehold.it/15/0F050F?text=) #0F050F | None  |
+| III   | ![#725882](https://placehold.it/15/725882?text=) #725882 | ![#191419](https://placehold.it/15/191419?text=) #191419 | 5000  |
+| IV    | ![#147851](https://placehold.it/15/147851?text=) #147851 | ![#051905](https://placehold.it/15/051905?text=) #051905 | 10000 |
+| V     | ![#3C78A0](https://placehold.it/15/3C78A0?text=) #3C78A0 | ![#0F0F19](https://placehold.it/15/0F0F19?text=) #0F0F19 | 15000 |
+
+# Maps
+
+### Level 1
+
+![Level 1](https://github.com/alphaanar/console-pac-man/raw/main/res/level-1.png)
+---
+
+### Level 2
+
+![Level 2](https://github.com/alphaanar/console-pac-man/raw/main/res/level-2.png)
+---
+
+### Level 3
+
+![Level 3](https://github.com/alphaanar/console-pac-man/raw/main/res/level-3.png)
+---
+
+### Level 4
+
+![Level 4](https://github.com/alphaanar/console-pac-man/raw/main/res/level-4.png)
+---
+
+### Level 5
+
+![Level 5](https://github.com/alphaanar/console-pac-man/raw/main/res/level-5.png)
