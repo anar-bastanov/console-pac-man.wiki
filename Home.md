@@ -11,7 +11,7 @@ Even after 44 years since its first release, Pac-Man is still fun to play. Many 
 The game starts with a little window greeting the player. The text slowly fills in and later it asks for a key press. Pressing `Enter` takes the player to the main menu. A short animation is performed before the main menu is listed. A big sign at the top of the screen displays the game title with a short animation using a "sliding window" effect and a loading bar below. Note that we make extensive use of [box-drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character) to draw grids and borders, [ANSI escape codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to manipulate foreground colors, background colors, and text styles, and [Unicode emojis](https://en.wikipedia.org/wiki/Emoji#In_Unicode) to represent various objects.
 
 ---
-![Launch](https://github.com/alphaanar/console-pac-man/blob/main/res/launch.gif)
+![Launch](https://github.com/anar-bastanov/console-pac-man/blob/main/res/launch.gif)
 ---
 
 ## Menus & Prompts & Input Validation
@@ -37,17 +37,17 @@ Different texts will also be colored differently:
 The program will try to validate every possible user input and print an error message in case of a failure; users can re-enter their input after an error. Inputs are parsed case-insensitively, i.e. it does not matter whether `a` or `A` is entered. Prompts that require multiple arguments use white-space characters as delimiters (except for newline characters); additionally, all extra characters are trimmed and ignored. Below you can see a list of all options in the main menu (`#`), a prompt for the user (`>`), and a series of error messages for different reasons (`!`):
 
 ---
-![Menu](https://github.com/alphaanar/console-pac-man/blob/main/res/menu.gif)
+![Menu](https://github.com/anar-bastanov/console-pac-man/blob/main/res/menu.gif)
 ---
 
 ## Levels
 
-There was only one blue map to play in in the original game. Therefore, we added four new maps to add a little more variety. To unlock the next level, the player has to reach a certain score in the previous level. This [page](https://github.com/alphaanar/console-pac-man/wiki/Levels) showcases all five levels, their colors, and the amount of score required to unlock them. The player can switch between levels with the option `L` and see their highest scores for every level with the option `H`.
+There was only one blue map to play in in the original game. Therefore, we added four new maps to add a little more variety. To unlock the next level, the player has to reach a certain score in the previous level. This [page](https://github.com/anar-bastanov/console-pac-man/wiki/Levels) showcases all five levels, their colors, and the amount of score required to unlock them. The player can switch between levels with the option `L` and see their highest scores for every level with the option `H`.
 
 ---
-![Choose Level](https://github.com/alphaanar/console-pac-man/blob/main/res/choose-level.png)
+![Choose Level](https://github.com/anar-bastanov/console-pac-man/blob/main/res/choose-level.png)
 ---
-![Highest Scores](https://github.com/alphaanar/console-pac-man/blob/main/res/highest-scores.png)
+![Highest Scores](https://github.com/anar-bastanov/console-pac-man/blob/main/res/highest-scores.png)
 ---
 
 ## Gameplay
@@ -56,11 +56,11 @@ The game starts as soon as the player enters `S` as an option. As it is in the o
 
 ---
 
-<img src="https://github.com/alphaanar/console-pac-man/raw/main/res/gameplay-1.png" alt="Gameplay 1" width="500" />
+<img src="https://github.com/anar-bastanov/console-pac-man/raw/main/res/gameplay-1.png" alt="Gameplay 1" width="500" />
 
 ---
 
-<img src="https://github.com/alphaanar/console-pac-man/raw/main/res/gameplay-2.png" alt="Gameplay 2" width="500" />
+<img src="https://github.com/anar-bastanov/console-pac-man/raw/main/res/gameplay-2.png" alt="Gameplay 2" width="500" />
 
 ---
 
@@ -69,4 +69,4 @@ The game starts as soon as the player enters `S` as an option. As it is in the o
 After having some fun and enjoying the game, the player can exit the game from the main menu with the option `Q`.
 
 ---
-![Quit](https://github.com/alphaanar/console-pac-man/blob/main/res/quit.png)
+![Quit](https://github.com/anar-bastanov/console-pac-man/blob/main/res/quit.png)
